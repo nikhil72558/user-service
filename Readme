@@ -1,0 +1,25 @@
+Create user
+
+api : http://localhost:8080/user-service/v1/api/users
+type : post
+body:
+{
+    "email":"nikhil72558@gmail.com",
+    "firstName" : "Nikhil",
+    "lastName" : "Dhandare",
+    "age": 42,
+    "status": "ACTIVE"
+}
+
+
+update user
+api : http://localhost:8080/user-service/v1/api/users
+type : put
+body:
+{
+    "email":"nikhil72558@gmail.com",
+    "firstName" : "Nikh",
+    "lastName" : "Dhand",
+    "age": 45,
+    "status": "ACTIVE"
+}
